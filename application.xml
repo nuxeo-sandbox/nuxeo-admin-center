@@ -4,6 +4,6 @@
     <packages/>
   </targetPlatform>
   <dependencies class="linked-hash-set">
-    <string>nuxeo-web-ui:2025.6.0</string>
+    <string>nuxeo-web-ui:2025.23.0</string>
   </dependencies>
 </application>
